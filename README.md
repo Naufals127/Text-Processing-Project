@@ -29,7 +29,7 @@ Hasil kedua sumber kemudian dianalisis dan dibandingkan untuk menyusun insight s
 
 ## Struktur Repository
 ```text
-├── dataset/          # Data hasi scraping dan data hasil pra-pemrosesan
+├── dataset/          # Data hasil scraping dan data hasil pra-pemrosesan
 ├── code/             # Notebook scraping, preprocessing, dan LDA
 └── README.md
 ```
